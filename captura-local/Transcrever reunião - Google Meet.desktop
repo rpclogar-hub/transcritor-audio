@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=Transcrever reunião - Google Meet
-Exec=/home/rpc/Claude/@.artifacts/transcritor-de-audio-plaud-note/captura-local/abrir-meet.sh
-Path=/home/rpc/Claude/@.artifacts/transcritor-de-audio-plaud-note/captura-local
+Exec=/home/rpc/Claude/@.artifacts/tool-transcricao-audio-plaud-note/captura-local/abrir-meet.sh
+Path=/home/rpc/Claude/@.artifacts/tool-transcricao-audio-plaud-note/captura-local
 Terminal=true
 Icon=audio-input-microphone
