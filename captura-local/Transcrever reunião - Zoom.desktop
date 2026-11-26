@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Transcrever reunião - Zoom
+Exec=/home/rpc/Claude/@.artifacts/transcritor-de-audio-plaud-note/captura-local/abrir-zoom.sh
+Path=/home/rpc/Claude/@.artifacts/transcritor-de-audio-plaud-note/captura-local
+Terminal=true
+Icon=audio-input-microphone

@@ -1,6 +1,6 @@
 # Transcritor de Aula (versão 2)
 
-Cópia evoluída do `plaud-note-online-transcricao-de-audio` (a original não foi alterada). Página estática (sem servidor): abre direto no navegador ou no GitHub Pages.
+Versão evoluída do antigo Transcritor de Reunião (versão 1). Página estática (sem servidor): abre direto no navegador ou no GitHub Pages.
 
 ## O que a versão 2 acrescenta: Modo aula (padrão)
 - Grava em blocos (1, 2, 5 ou 10 min), corta numa pausa na fala, abre o próximo bloco sem lacuna e transcreve o anterior.
@@ -21,3 +21,6 @@ Cópia evoluída do `plaud-note-online-transcricao-de-audio` (a original não fo
 
 ## Armazenamento próprio
 Usa chaves `transcritor_aula_*` e o banco `transcritor_aula`, separados da versão 1.
+
+## Captura local (aplicativo Zoom e Google Meet, Linux)
+Programa de terminal em `captura-local/` (PipeWire + Whisper local, ETL ao parar). Atalhos `.desktop` na própria pasta; as transcrições vão para `reunioes/`, ignorada pelo git. Ver `captura-local/LEIA-ME.md`.
